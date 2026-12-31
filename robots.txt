@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: 'https://example.com' ## Required to generate sitemap by next-sitemap
+
+# Sitemaps
+Sitemap: 'https://example.com' ## Required to generate sitemap by next-sitemap/sitemap.xml
